@@ -1,1 +1,1 @@
-Welcome to the HIT-Schedule-Master wiki!
+这里汇集了一些在使用本程序的常见问题以及使用帮助。
